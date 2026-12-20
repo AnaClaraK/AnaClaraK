@@ -29,7 +29,7 @@
 
 - 🎓 Técnica em Desenvolvimento de Sistemas — SENAI Santo Paschoal Crepaldi (2025 - 2026)
 - 🌎 Português Nativo
-- 🇺🇸 Inglês Intermediário (B1)
+- 🇺🇸 Inglês Intermediário Avançado (B2)
 - 📍 Presidente Prudente - SP
 
 ---
